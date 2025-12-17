@@ -60,7 +60,7 @@ templateCommentaireEval <- "## Évaluateur : %s
 
 %s
 
-## Note finale (Calculé à partir des notes précédentes)
+## Note finale
 
 ### %s
 
@@ -87,7 +87,7 @@ templateCommentaireNoEval <- "
 
 %s
 
-## Note finale (Calculé à partir des notes précédentes)
+## Note finale
 
 ### %s
 
