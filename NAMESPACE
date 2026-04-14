@@ -2,6 +2,7 @@
 
 export(ECL619)
 export(PBI700)
+export(PBI700_706)
 export(PBI702)
 importFrom(glue,glue)
 importFrom(purrr,walk)
