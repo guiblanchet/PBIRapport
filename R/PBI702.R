@@ -21,7 +21,6 @@
 #'
 #' De plus, toutes les informations doivent être sur la première feuille Excel.
 #'
-#' @export
 #' @importFrom readxl read_xlsx
 #' @importFrom rmarkdown render
 #' @importFrom purrr walk
